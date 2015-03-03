@@ -1,6 +1,6 @@
-Hi guys, I'm just giving a bit of an info / status dump after group chat today so everyone is on the same page.
+Hi all, I'm just giving a bit of an info / status dump after group chat today so everyone is on the same page.
 
-The project now has some fairly well-defined components / tasks:
+# Project components / tasks
 
 ## ShEx-validator
 [https://github.com/HeriotWattMEng2015/ShEx-validator](https://github.com/HeriotWattMEng2015/ShEx-validator)
@@ -58,6 +58,7 @@ This is the user-facing front end to the ShEx validator, which uses the configur
 Currently just using bootstrap and jQuery with a bit of custom JavaScript and CSS, it's just meant to be a shiny front-end to make users feel at ease. 
 This UI task also incorporates the User Experience bits of this project; that is, deciding how best to display errors to the user and displaying them in a non-confusing manner.
 
+# Summary
 
 As far as I'm aware, the following people should now be working on the following things:
 
