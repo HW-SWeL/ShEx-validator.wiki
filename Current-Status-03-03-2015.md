@@ -19,8 +19,10 @@ So far there are 4. We probably ought to have 10 times that, given the complexit
 ## ShEx requirement levels syntax
 The standard ShEx syntax currently supports cardinality (using * and + symbols) and some variants (read: our variant) support negation (using the ! symbol).
 However, the W3C ([http://www.w3.org/wiki/RfcKeywords](http://www.w3.org/wiki/RfcKeywords)) actually recommends the keywords defined in IETF RFC 2119 ([http://www.ietf.org/rfc/rfc2119.txt](http://www.ietf.org/rfc/rfc2119.txt)) when writing a spec.
-These 10 keywords are as defined: "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED",  "MAY", "OPTIONAL"
-We have decided to modify our variant of ShEx to support storing these requirement levels as a string in the ShEx schema, marked by backticks (e.g. `SHOULD` ).
+
+These 10 keywords are as defined: `"MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", "OPTIONAL"`
+
+We have decided to modify our variant of ShEx to support storing these requirement levels as a string in the ShEx schema, marked by backticks (e.g. `\`SHOULD\`` ).
 This will allow us to have a single ShEx schema which stores these semantic keywords about shapes without modifying the basic validation functionality.
 The validator will then be able to display optional warnings or errors if these semantic keywords are not met, on top of the basic cardinality and negation rules in the schema.
 
