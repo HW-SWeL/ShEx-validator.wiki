@@ -61,18 +61,25 @@ This UI task also incorporates the User Experience bits of this project; that is
 
 As far as I'm aware, the following people should now be working on the following things:
 
-Sunil​: ShEx Validata Management (creating front-end tool)
+### Sunil​
+ShEx Validata Management (creating front-end tool)
 
-Tomas​: ShEx-validator (improving callbacks, adding semi-technical, plain english error explanations)
+### Tomas​
+ShEx-validator (improving callbacks, adding semi-technical, plain english error explanations)
 
-Jacob​: ShEx requirement levels syntax (adding new syntax to shexParser.pegjs and recompiling with PEG to create new ShEx parser, modifying UnaryRule in Erics_RDF.js to pass new value through)
+### Jacob​
+ShEx requirement levels syntax (adding new syntax to shexParser.pegjs and recompiling with PEG to create new ShEx parser, modifying UnaryRule in Erics_RDF.js to pass new value through)
 
-Leif​: ShEx Schema Generator (creating front-end tool)
+### Leif​
+ShEx Schema Generator (creating front-end tool)
 
-Johnny​: Working HCLS ShEx (improving perl script (?), battling HCLS nonsense to improve something.shex) 
+### Johnny​
+Working HCLS ShEx (improving perl script (?), battling HCLS nonsense to improve something.shex) 
 
-Andrew​: ShEx Validata UI (actually doing sensible things with validation callbacks to show useful stuff to the user)
+### Andrew​
+ShEx Validata UI (actually doing sensible things with validation callbacks to show useful stuff to the user)
 
-Roisin​: ShEx Validata UI (?) (I've sent you a message!)
+### Roisin​
+ShEx Validata UI (?) (I've sent you a message!)
 
-Please let me know if I've got anything wrong here or I'm missing something!
+> Please let me know if I've got anything wrong here or I'm missing something!
