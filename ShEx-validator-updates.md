@@ -1,7 +1,5 @@
 ##New features
 
-https://github.com/HeriotWattMEng2015/ShEx-validator/tree/typeFinder has the code
-
 As per the README the usage now looks like this
 ```js
 var ShEx = require('ShEx-validator');
