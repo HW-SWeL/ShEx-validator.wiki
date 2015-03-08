@@ -54,6 +54,6 @@ updateSchema and updateData do what you would expect and mean that both don't ha
 ##Future
 The plan is for findShapes to not only return the exact matches (ie. those that already pass the validate function but to also return the shape with least errors so as to guess which shape it is closest to being valid to).
 
-Also parseSchema will be updated to return a clear set of possible shapes and parseData will be updated to return a clear set of possible nodes.
+Also the  schemaParsed callback will be given a clear set of possible shapes and dataParsed callback a clear set of possible nodes.
 
 This should allow the UI to have fairly good defaults (w/o hardcoding them) but also flexible in letting the user pick which nodes get validated against which shapes
