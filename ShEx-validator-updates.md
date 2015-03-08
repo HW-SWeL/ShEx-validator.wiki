@@ -38,14 +38,14 @@ a Validator object has these functions:
 v.updateSchema(schemaText);
 v.updateData(dataText);
 v.findShapes();
-v.validate(startingNodes);
+v.validate(startingShapes);
 ```
 
 updateSchema and updateData do what you would expect and mean that both don't have to be parsed every time anything changes. callbacks and options can be safely modified directly ie. `validator.callbacks.validationResult = function(result) {...};`
 
-`findShapes()` returns an object where the keys are the names of the nodes in the data file ie. `'<http://rdf.ebi.ac.uk/chembl/chembl>'` and the values are either null if it didn't find a matching shape or the shape name if it did ie. `'<SummaryLevelShape>'`.
+`findShapes()` returns an object where the keys are the names of the shapes in the data file ie. `'<http://rdf.ebi.ac.uk/chembl/chembl>'` and the values are either null if it didn't find a matching shape or the shape definition name if it did ie. `'<SummaryLevelShape>'`.
 
-`validate(startingNodes)` is the same function as before except startingNodes is now an object of exactly the form returned by findShapes. Obviously however the user might want to change which nodes get validated against which shapes. If the shape is null ie. `{ "<http://rdf.ebi.ac.uk/chembl/chembl15>": null}` is passed in then nothing will be validated.
+`validate(startingShapes)` is the same function as before except startingShapes is now an object of exactly the form returned by findShapes. Obviously however the user might want to change which shapes get validated against which shape definition. If the shape definition is null ie. `{ "<http://rdf.ebi.ac.uk/chembl/chembl15>": null}` is passed in then nothing will be validated.
 
 ##Callback changes
 
@@ -66,4 +66,4 @@ The only object which is coming direct from RDF.js is the RDF.Triple and this is
 ##Future
 The plan is for findShapes to not only return the exact matches (ie. those that already pass the validate function but to also return the shape with least errors so as to guess which shape it is closest to being valid to).
 
-This should allow the UI to have fairly good defaults (w/o hardcoding them) but also flexible in letting the user pick which nodes get validated against which shapes
+This should allow the UI to have fairly good defaults (w/o hardcoding them) but also flexible in letting the user pick which shapes get validated against which shape definitions
